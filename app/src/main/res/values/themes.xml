@@ -1,0 +1,7 @@
+<resources>
+    <color name="stage">#0A1219</color>
+    <style name="Theme.Contortionist" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/stage</item>
+    </style>
+    <style name="Theme.Contortionist.Invisible" parent="android:Theme.Translucent.NoTitleBar" />
+</resources>

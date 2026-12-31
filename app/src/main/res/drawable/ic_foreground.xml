@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A figure bent backwards into an arch. -->
+    <path android:strokeColor="#9CCBFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M34,72 L34,58 C34,34 74,34 74,58 L74,72" />
+    <path android:strokeColor="#9CCBFF" android:strokeWidth="7" android:strokeLineCap="round"
+        android:pathData="M74,72 L81,72" />
+    <path android:fillColor="#FF9C8F" android:pathData="M45,62 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+</vector>
