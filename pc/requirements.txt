@@ -1,0 +1,2 @@
+cryptography>=43
+pynput>=1.7.7
